@@ -1,0 +1,13 @@
+# 全局屏蔽区（可选，对所有主题生效）
+[GLOBAL_FILTER]
+震惊
+-site:baijiahao.baidu.com
+
+[SEARCH_TOPICS]
+
+[用 AI 赚钱]
+用 AI 赚钱 副业 实操
+AI side hustle making money
+how creators make money with AI
+@8
+~7d
