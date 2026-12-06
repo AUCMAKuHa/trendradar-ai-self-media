@@ -28,12 +28,12 @@ on:
     #
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     #
-    # 📝 每天三次：新加坡/上海时间 09:00、15:00、21:00（UTC+8，无夏令时）
-    #    GitHub Actions 的 cron 用 UTC，对应 01:00、07:00、13:00 UTC
-    # 📝 Three times a day: 09:00, 15:00, 21:00 Asia/Singapore / Asia/Shanghai (UTC+8, no DST)
-    #    GitHub Actions cron is UTC, so 01:00, 07:00, and 13:00 UTC
+    # 📝 每天一次：新加坡/上海时间 21:00（UTC+8，无夏令时）
+    #    GitHub Actions 的 cron 用 UTC，对应 13:00 UTC
+    # 📝 Once a day: 21:00 Asia/Singapore / Asia/Shanghai (UTC+8, no DST)
+    #    GitHub Actions cron is UTC, so 13:00 UTC
     #
-    - cron: "0 1,7,13 * * *"
+    - cron: "0 13 * * *"
 
   workflow_dispatch:
 
